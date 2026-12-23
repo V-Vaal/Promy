@@ -5,7 +5,7 @@ requires-python = ">=3.11"
 dependencies = [
     "fastapi==0.135.2",
     "uvicorn==0.42.0",
-    "python-multipart==0.0.22",
+    "python-multipart==0.0.31",
     "paddlepaddle==3.3.1",
     "rapidocr-onnxruntime==1.4.4",
     "opencv-python-headless==4.13.0.92",
